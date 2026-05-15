@@ -4,8 +4,8 @@ A modern, responsive full-stack application for managing service requests (plumb
 
 ## 🚀 Live Links
 
-- **Frontend (Vercel)**: [https://your-vercel-app-url.vercel.app](https://your-vercel-app-url.vercel.app) *(Replace with actual link)*
-- **Backend (Render)**: [https://your-render-app-url.onrender.com](https://your-render-app-url.onrender.com) *(Replace with actual link)*
+- **Frontend (Vercel)**: [https://mini-service-request-board-nu.vercel.app](https://mini-service-request-board-nu.vercel.app)
+- **Backend (Render)**: [https://mini-service-request-board.onrender.com](https://mini-service-request-board.onrender.com)
 
 ## 🔑 Test Credentials (Admin Login)
 - **Email**: `admin@example.com`
